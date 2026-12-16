@@ -1,2 +1,2 @@
 # Bloomie-apk
-A personal diary and mood conpanion
+A personal diary and mood companion
