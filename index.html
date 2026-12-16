@@ -11,19 +11,37 @@
 <body>
 
     <main id="app">
-        <section class="welcome-screen">
+        <section class="login-screen">
             <div class="flower">🌷</div>
-            <h1>Bloomie</h1>
-            <p>A little space to feel, heal, and bloom.</p>
 
-            <div class="loading">
-                <div class="loading-bar"></div>
+            <h1>Welcome to Bloomie</h1>
+            <p class="subtitle">
+                A little space to feel, heal, and bloom.
+            </p>
+
+            <div class="login-card">
+                <h2>Your Little Garden Awaits</h2>
+                <p>Enter your name to begin your journey.</p>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Your name..."
+                    autocomplete="name"
+                >
+
+                <button id="continueBtn">
+                    Let's Bloom 🌸
+                </button>
+
+                <p id="errorMessage" class="error"></p>
             </div>
 
-            <small>Growing a little happiness...</small>
+            <small>Made with love, just for your little moments.</small>
         </section>
     </main>
 
     <script src="script.js"></script>
 </body>
 </html>
+
